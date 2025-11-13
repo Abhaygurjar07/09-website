@@ -3,20 +3,22 @@ import React from "react";
 const MovingText = () => {
   return (
     <div className="relative w-full overflow-hidden bg-black py-6">
-      <div className="whitespace-nowrap animate-marquee flex items-center">
+      {/* Moving text container */}
+      <div className="flex items-center whitespace-nowrap animate-marquee">
         {Array(8)
           .fill("NEW ARRIVAL")
           .map((text, i) => (
             <span
               key={i}
-              className="text-5xl  font-bold text-white drop-shadow-[0_0_15px_rgba(0,255,255,0.6)] mx-10 tracking-widest"
+              className="text-5xl font-bold text-white drop-shadow-[0_0_15px_rgba(0,255,255,0.6)] mx-10 tracking-widest"
             >
               {text}
             </span>
           ))}
       </div>
 
-      <style jsx>{`
+      {/* Animation keyframes */}
+      <style>{`
         @keyframes marquee {
           0% {
             transform: translateX(0%);
@@ -35,4 +37,3 @@ const MovingText = () => {
 };
 
 export default MovingText;
-
