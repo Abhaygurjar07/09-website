@@ -1,0 +1,6 @@
+@import "tailwindcss";
+/* index.css (after @tailwind base/components/utilities) */
+.hero-neon {
+  background-image: radial-gradient(1200px 600px at 10% 20%, rgba(0,255,240,0.06), transparent),
+                    radial-gradient(900px 450px at 90% 80%, rgba(255,0,230,0.04), transparent);
+}
